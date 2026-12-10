@@ -7,6 +7,8 @@
   <img src="docs/images/akiyama-pulsar-top.webp" alt="Akiyama Pulsar seen from above" width="400">
 </p>
 
+**Made by [Hugo Alfaro](https://github.com/hugocomunica) with [ChatGPT (Codex)](https://openai.com/codex/).**
+
 An open source CoreAudio driver for the **Akiyama Pulsar**, a DJ controller with a built-in 4-in/4-out USB sound card that macOS does not recognize as an audio device. With the driver, Traktor and other apps can play through its Master and headphone outputs.
 
 > **Only for the Akiyama Pulsar.** To check yours, open System Information > USB: the vendor ID must be `0x200c` and the product ID `0x1033`.
