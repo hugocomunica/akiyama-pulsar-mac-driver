@@ -1,0 +1,24 @@
+Akiyama Pulsar driver for macOS (experimental)
+https://github.com/hugocomunica/akiyama-pulsar-mac-driver
+
+INSTALL
+1. Close your audio apps and open Terminal.
+2. Type "sh " (with a space), drag install.sh onto the window and press Return.
+3. Enter your Mac password. Sound stops for a couple of seconds.
+4. Connect the Pulsar and choose "Akiyama Pulsar" in your DJ app, at 48 kHz.
+   Master is outputs 1/2, headphones are outputs 3/4. Start with the volume low.
+
+UNINSTALL
+Do the same with uninstall.sh.
+
+INSTALAR
+1. Cierra los programas de audio y abre Terminal.
+2. Escribe "sh " (con un espacio), arrastra install.sh a la ventana y pulsa Intro.
+3. Escribe la contraseña del Mac. El sonido se corta un par de segundos.
+4. Conecta la Pulsar y elige "Akiyama Pulsar" en tu programa de DJ, a 48 kHz.
+   Master son las salidas 1/2 y los auriculares, las 3/4. Empieza con el volumen bajo.
+
+DESINSTALAR
+Haz lo mismo con uninstall.sh.
+
+Not affiliated with or endorsed by Akiyama.

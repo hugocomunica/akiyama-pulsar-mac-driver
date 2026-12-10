@@ -1,0 +1,36 @@
+Akiyama Pulsar, USB configuration descriptor (vendor 0x200c, product 0x1033)
+281 bytes, 5 interfaces. Captured with tools/pulsar_usb_descriptors.m
+
+offset=000 type=0x02 length=9 bytes=09 02 19 01 05 01 00 00 fa
+offset=009 type=0x04 length=9 bytes=09 04 00 00 00 01 01 00 00
+offset=018 type=0x24 length=11 bytes=0b 24 01 01 01 35 00 03 01 02 04
+offset=029 type=0x24 length=12 bytes=0c 24 02 05 01 01 00 04 33 00 00 00
+offset=041 type=0x24 length=9 bytes=09 24 03 08 01 03 00 05 00
+offset=050 type=0x24 length=12 bytes=0c 24 02 09 01 02 00 04 0f 00 00 00
+offset=062 type=0x24 length=9 bytes=09 24 03 0c 01 01 00 09 00
+offset=071 type=0x04 length=9 bytes=09 04 01 00 00 01 02 00 00
+offset=080 type=0x04 length=9 bytes=09 04 01 01 01 01 02 00 00
+offset=089 type=0x24 length=7 bytes=07 24 01 05 01 01 00
+offset=096 type=0x24 length=11 bytes=0b 24 02 01 04 02 10 01 80 bb 00
+offset=107 type=0x05 length=9 bytes=09 05 01 09 80 01 01 00 00
+offset=116 type=0x25 length=7 bytes=07 25 01 01 00 00 00
+offset=123 type=0x04 length=9 bytes=09 04 02 00 00 01 02 00 00
+offset=132 type=0x04 length=9 bytes=09 04 02 01 01 01 02 00 00
+offset=141 type=0x24 length=7 bytes=07 24 01 0c 01 01 00
+offset=148 type=0x24 length=11 bytes=0b 24 02 01 04 02 10 01 80 bb 00
+offset=159 type=0x05 length=9 bytes=09 05 82 0d 80 01 01 00 00
+offset=168 type=0x25 length=7 bytes=07 25 01 01 00 00 00
+offset=175 type=0x04 length=9 bytes=09 04 04 00 02 01 03 00 00
+offset=184 type=0x24 length=7 bytes=07 24 01 00 01 41 00
+offset=191 type=0x24 length=6 bytes=06 24 02 01 01 00
+offset=197 type=0x24 length=6 bytes=06 24 02 02 02 00
+offset=203 type=0x24 length=9 bytes=09 24 03 01 03 01 02 01 00
+offset=212 type=0x24 length=9 bytes=09 24 03 02 04 01 01 01 00
+offset=221 type=0x05 length=9 bytes=09 05 04 02 40 00 00 00 00
+offset=230 type=0x25 length=5 bytes=05 25 01 01 01
+offset=235 type=0x05 length=9 bytes=09 05 84 02 40 00 00 00 00
+offset=244 type=0x25 length=5 bytes=05 25 01 01 03
+offset=249 type=0x04 length=9 bytes=09 04 05 00 02 03 00 00 00
+offset=258 type=0x21 length=9 bytes=09 21 00 01 00 01 22 21 00
+offset=267 type=0x05 length=7 bytes=07 05 03 03 10 00 0a
+offset=274 type=0x05 length=7 bytes=07 05 83 03 20 00 0a

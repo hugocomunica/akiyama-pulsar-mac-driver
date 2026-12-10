@@ -1,0 +1,7 @@
+build/
+dist/
+*.wav
+.DS_Store
+.claude/
+# Internal working notes
+HANDOFF.md
