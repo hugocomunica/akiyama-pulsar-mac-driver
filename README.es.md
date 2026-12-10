@@ -2,6 +2,11 @@
 
 [English](README.md) · **Español**
 
+<p align="center">
+  <img src="docs/images/akiyama-pulsar.webp" alt="Controladora de DJ Akiyama Pulsar" width="400">
+  <img src="docs/images/akiyama-pulsar-top.webp" alt="Akiyama Pulsar vista desde arriba" width="400">
+</p>
+
 Un driver CoreAudio de código abierto para la **Akiyama Pulsar**, una controladora de DJ con tarjeta de sonido USB de 4 entradas y 4 salidas que macOS no reconoce como dispositivo de audio. Con el driver, Traktor y otros programas pueden sonar por sus salidas Master y de auriculares.
 
 > **Solo para la Akiyama Pulsar.** Para comprobar la tuya, abre Información del Sistema > USB: el ID de fabricante debe ser `0x200c` y el de producto `0x1033`.
@@ -85,6 +90,6 @@ El plug-in deriva del ejemplo NullAudio de Apple.
 
 ## Licencia
 
-[MIT](LICENSE). Las partes que derivan del ejemplo de Apple conservan [su propia licencia](driver/hal/LICENSE-Apple-NullAudio.txt).
+[MIT](LICENSE). Las partes que derivan del ejemplo de Apple conservan [su propia licencia](driver/hal/LICENSE-Apple-NullAudio.txt). Las fotos del producto son de su dueño y no están cubiertas por la licencia MIT.
 
 Proyecto independiente, sin relación con Akiyama ni respaldo de la marca. Akiyama, Traktor y los demás nombres son de sus dueños y se usan solo para identificar los productos.

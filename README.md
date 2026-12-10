@@ -2,6 +2,11 @@
 
 **English** · [Español](README.es.md)
 
+<p align="center">
+  <img src="docs/images/akiyama-pulsar.webp" alt="Akiyama Pulsar DJ controller" width="400">
+  <img src="docs/images/akiyama-pulsar-top.webp" alt="Akiyama Pulsar seen from above" width="400">
+</p>
+
 An open source CoreAudio driver for the **Akiyama Pulsar**, a DJ controller with a built-in 4-in/4-out USB sound card that macOS does not recognize as an audio device. With the driver, Traktor and other apps can play through its Master and headphone outputs.
 
 > **Only for the Akiyama Pulsar.** To check yours, open System Information > USB: the vendor ID must be `0x200c` and the product ID `0x1033`.
@@ -85,6 +90,6 @@ The plug-in is derived from Apple's NullAudio sample.
 
 ## License
 
-[MIT](LICENSE). The parts derived from Apple's sample keep [their own license](driver/hal/LICENSE-Apple-NullAudio.txt).
+[MIT](LICENSE). The parts derived from Apple's sample keep [their own license](driver/hal/LICENSE-Apple-NullAudio.txt). The product photos belong to their owner and are not covered by the MIT license.
 
 Independent project, not affiliated with or endorsed by Akiyama. Akiyama, Traktor and other names belong to their owners and are used only to identify the products.
