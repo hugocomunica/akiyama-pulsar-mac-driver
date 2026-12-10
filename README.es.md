@@ -84,7 +84,7 @@ cd akiyama-pulsar-mac-driver
 
 ## Créditos
 
-Creado por [Hugo Alfaro](https://github.com/hugocomunica). El driver se desarrolló con [Codex](https://openai.com/codex/) y esta versión pública se preparó con [Claude](https://claude.com/claude-code).
+Creado por [Hugo Alfaro](https://github.com/hugocomunica). El driver se desarrolló con [ChatGPT (Codex)](https://openai.com/codex/). [Claude](https://claude.com/claude-code) solo ayudó a preparar este repositorio: documentación, paquete y scripts.
 
 El plug-in deriva del ejemplo NullAudio de Apple.
 
